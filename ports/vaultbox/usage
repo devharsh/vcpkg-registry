@@ -1,0 +1,6 @@
+vaultbox provides a CMake target:
+
+    find_package(vaultbox CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE vaultbox::vaultbox)
+
+Include the header with: #include <vaultbox/lib.hpp>

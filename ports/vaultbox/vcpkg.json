@@ -1,11 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "vaultbox",
-  "version": "1.0.0",
-  "description": "Header-only C++ library for forward-secure, replicated, randomized, rate-less storage and transmission, built on Crypto++.",
+  "version": "2.0.0",
+  "description": "C++ library for forward-secure, replicated, randomized, rate-less storage and transmission, built on Crypto++.",
   "homepage": "https://github.com/devharsh/VaultBox",
   "license": "GPL-3.0-or-later",
-  "supports": "!uwp",
+  "supports": "!windows | mingw",
   "dependencies": [
     "cryptopp",
     {
